@@ -1,0 +1,14 @@
+# pre-commit.ci runs on every repository of mine, and fails without a config; these are the
+# general hooks my site uses, at the same version
+repos:
+- repo: https://github.com/pre-commit/pre-commit-hooks
+  rev: v6.0.0
+  hooks:
+  - id: check-added-large-files
+    args: [--maxkb=512]
+  - id: check-merge-conflict
+  - id: check-yaml
+  - id: detect-private-key
+  - id: end-of-file-fixer
+  - id: mixed-line-ending
+  - id: trailing-whitespace
