@@ -27,17 +27,6 @@ My pitch corrector is still in development, and I can't name it yet. It's three 
 detector based on pYIN, a pitch chooser that decides what note was meant without flattening a
 singer's slides and vibrato, and a pitch shifter based on PSOLA.
 
-### Projects
-
-* [BenBot](https://github.com/benthevining/BenBot), a chess engine in C++23. It speaks UCI,
-  searches on several threads, and its evaluation is handcrafted, with a tuner of its own for the
-  weights; changes are tested with SPRT. It plays [on Lichess](https://lichess.org/@/ben-bot), and
-  you can [play it in your browser](https://benvining.dev/projects/#benbot) on my site.
-* [linfra](https://github.com/benthevining/linfra), the CMake my projects share for
-  cross-compiling and testing C++ on desktop, mobile and WebAssembly.
-* [plugin-cancellation-testing](https://github.com/benthevining/plugin-cancellation-testing), a
-  CMake module that registers audio cancellation tests for plugins with CTest.
-
 ### Clients
 
 Besides Mastering The Mix, I've written code for [Leapwing Audio](https://www.leapwingaudio.com),
@@ -55,5 +44,4 @@ I still make music now and then: [Bandcamp](https://benvining.bandcamp.com) ·
 [Spotify](https://open.spotify.com/artist/2UA73qR4E3nNPjjf8CphX8) ·
 [SoundCloud](https://soundcloud.com/benvining)
 
-<sub>The header's waves are the first four harmonics of a tone, as in my site's margin;
-`scripts/header.mjs` draws them.</sub>
+<sub>The header's waves are the first four harmonics of a tone, as in my site's margin.</sub>
